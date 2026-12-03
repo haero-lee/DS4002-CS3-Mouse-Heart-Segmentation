@@ -31,7 +31,7 @@ DS4002-CS3-Mouse-Heart-Segmentation/
 │   ├── heart_seg_starter.ipynb     Starter notebook: explore, split, train, evaluate, compare
 │   └── heart_seg_utils.py          Helper functions the notebook imports (loading, U-Net, Dice, plots)
 └── SUPPLEMENTAL_MATERIALS/
-    ├── README.md                   The two readings to print, with links
+    ├── README.md                   The two readings with links
     ├── primer.md                   Plain-language background for the case study
     └── example_output.png          What a finished model's tracing looks like
 ```
