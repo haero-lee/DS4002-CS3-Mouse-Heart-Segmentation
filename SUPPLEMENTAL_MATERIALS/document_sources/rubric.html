@@ -1,0 +1,82 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Heart of the Matter: Rubric</title>
+<style>
+  @page { size: Letter; margin: 0.6in 0.7in; }
+  body { font-family: "Calibri", "Carlito", Arial, sans-serif; color: #1A1F2B; font-size: 10.5pt; line-height: 1.35; margin: 0; }
+  h1 { font-family: "Cambria", "Caladea", Georgia, serif; font-size: 17pt; margin: 0 0 2px; }
+  .meta { color: #3C4656; margin: 0 0 8px; }
+  .meta b { color: #1A1F2B; }
+  p { margin: 0 0 6px; }
+  .lead { font-weight: 700; }
+  ul, ol { margin: 2px 0 7px 20px; padding: 0; }
+  li { margin-bottom: 2px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 4px; }
+  th { background: #14213D; color: #fff; text-align: left; padding: 5px 8px; font-size: 10.5pt; }
+  td { border: 1px solid #C9D0DA; padding: 5px 8px; vertical-align: top; }
+  td:first-child { width: 22%; font-weight: 700; background: #F1F4F8; }
+  td ul { margin: 0 0 0 16px; }
+  tr { page-break-inside: avoid; }
+  .small { font-size: 9pt; color: #5B6472; margin-top: 8px; }
+</style></head>
+<body>
+  <h1>Case Study Rubric: Heart of the Matter</h1>
+  <p class="meta"><b>Tracing a mouse heart with deep learning</b> · DS 4002 case study · Individual assignment · About 6–8 hours<br>
+  <b>Submission:</b> a link to your GitHub repo (or a zip file) containing your completed notebook, its saved outputs, and your memo as a PDF.</p>
+
+  <p><span class="lead">Why am I doing this?</span> Image data is everywhere in science and medicine, and segmentation, labeling every pixel of an image, is one of the most common things models are asked to do with it. In this case study you will train a real medical-imaging model on real research data and judge it the way a lab would. Along the way you'll practice a skill that matters more than any single model: deciding whether a result is trustworthy and explaining that to someone who isn't a data scientist.</p>
+
+  <p><span class="lead">What am I going to do?</span> You will work through the starter notebook in the <code>SCRIPTS</code> folder, which runs on free Google Colab. The code is provided; your job is to run it, change it, look closely at what it produces, and draw conclusions. Specifically, you will:</p>
+  <ol>
+    <li><b>Explore</b> the MRI data: what one mouse's file contains, what the heart looks like when relaxed (end-diastole, ED) and squeezed (end-systole, ES), and how much of each image is heart.</li>
+    <li><b>Split</b> the 130 mice into training, validation and test groups so no heart appears in two groups.</li>
+    <li><b>Train</b> a 2D U-Net to label every pixel as background, heart muscle (myocardium) or blood pool.</li>
+    <li><b>Evaluate</b> it on the test mice with the Dice score, separately for each structure at ED and ES.</li>
+    <li><b>Compare</b> your scores with the published UNet 3+ results in <code>DATA/benchmark_unet3plus.csv</code>.</li>
+    <li><b>Write</b> a memo of at most 2 pages to your PI: should the lab use this model?</li>
+  </ol>
+
+  <p><span class="lead">Tips for success</span></p>
+  <ul>
+    <li>Read the primer in <code>SUPPLEMENTAL_MATERIALS</code> first. Ten minutes there saves an hour of confusion.</li>
+    <li>Turn on Colab's GPU before training (Runtime → Change runtime type → T4 GPU). Run once with <code>QUICK_TEST = True</code> to make sure everything works.</li>
+    <li>Answer the ✏️ <i>Your turn</i> questions as you go. They are the skeleton of your memo.</li>
+    <li>Change one thing at a time when you experiment, and write down what happened.</li>
+    <li>Your PI is not a data scientist. If a sentence in your memo needs a glossary, rewrite it.</li>
+  </ul>
+
+  <p><span class="lead">How will I know I have succeeded?</span> You will meet expectations when you meet the criteria below.</p>
+  <table>
+    <tr><th>Spec category</th><th>Spec details</th></tr>
+    <tr><td>Formatting</td><td><ul>
+      <li>Your notebook runs from top to bottom without errors and keeps its outputs (tables and figures visible).</li>
+      <li>Your repo or zip contains the notebook, <code>split.json</code>, <code>test_scores.csv</code> and your memo as a PDF.</li>
+      <li>The memo is no more than 2 pages, including figures and tables.</li></ul></td></tr>
+    <tr><td>Data exploration</td><td><ul>
+      <li>At least two figures: one MRI slice with its expert tracing at both ED and ES, and one showing class balance (how much of the image is background, muscle and blood).</li>
+      <li>Written answers to the Part 1 questions, including why heavy class imbalance matters.</li></ul></td></tr>
+    <tr><td>Data preparation</td><td><ul>
+      <li>Mice are split into training, validation and test groups with no mouse in two groups, and the notebook proves it.</li>
+      <li>You state how many mice and 2D images are in each group, and explain in 2–3 sentences why splitting by mouse matters.</li></ul></td></tr>
+    <tr><td>Model and training</td><td><ul>
+      <li>You train a 2D U-Net (the provided one or your own version) and show training and validation curves.</li>
+      <li>You try at least one change (for example: more epochs, a different <code>base_filters</code>, no augmentation) and report how it affected validation Dice.</li>
+      <li>You explain what the curves say about overfitting.</li></ul></td></tr>
+    <tr><td>Evaluation</td><td><ul>
+      <li>You report Dice for myocardium and blood pool at ED and at ES, as mean ± standard deviation across test mice.</li>
+      <li>Target: a mean Dice of at least 0.85 across the four scores. If you fall short, explain why you think that happened and what you would try next.</li></ul></td></tr>
+    <tr><td>Benchmark comparison</td><td><ul>
+      <li>A table comparing your scores with the published UNet 3+ scores, showing the difference for each.</li>
+      <li>At least two reasons the comparison might not be perfectly fair (for example: different test mice, training settings or scoring details).</li>
+      <li>Where your model does best and worst, and why scoring ED and ES separately tells you more than one average.</li></ul></td></tr>
+    <tr><td>Visual results</td><td><ul>
+      <li>Overlay figures for your best and worst test mouse.</li>
+      <li>A short description of where the model goes wrong (edges, thin muscle wall, whole slices, ED vs ES).</li></ul></td></tr>
+    <tr><td>Memo to your PI</td><td><ul>
+      <li>Written for a scientist who knows hearts but not machine learning.</li>
+      <li>Covers: the question, what you did, your results (one table and one figure), a clear recommendation, and at least two limitations.</li>
+      <li>Every number in the memo matches your notebook.</li></ul></td></tr>
+    <tr><td>Stretch goal (optional)</td><td><ul>
+      <li>Compare ejection fraction from your model's tracings with the expert's (Part 7 of the notebook), and use it to argue whether your Dice score is good enough for real research.</li></ul></td></tr>
+  </table>
+  <p class="small">Acknowledgements: This rubric follows the structure of the DS 4002 rubrics (Prof. Loreto Alonzi), adapted from Streifer &amp; Palmer (2020). Data and benchmark: W. Shah et al., J. Cardiovasc. Magn. Reson., 2026.</p>
+</body></html>

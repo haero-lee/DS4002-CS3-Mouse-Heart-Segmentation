@@ -1,0 +1,6 @@
+structure,phase,dice_mean,dice_sd,test_mice,source
+blood_pool,ED,0.95,0.02,25,"Shah et al. 2026, J. Cardiovasc. Magn. Reson., Table 1 (internal 9.4T test set)"
+myocardium,ED,0.89,0.03,25,"Shah et al. 2026, J. Cardiovasc. Magn. Reson., Table 1 (internal 9.4T test set)"
+blood_pool,ES,0.93,0.03,25,"Shah et al. 2026, J. Cardiovasc. Magn. Reson., Table 1 (internal 9.4T test set)"
+myocardium,ES,0.92,0.02,25,"Shah et al. 2026, J. Cardiovasc. Magn. Reson., Table 1 (internal 9.4T test set)"
+overall,ED_and_ES,0.92,0.02,25,"Shah et al. 2026, J. Cardiovasc. Magn. Reson., Table 1 (internal 9.4T test set)"
