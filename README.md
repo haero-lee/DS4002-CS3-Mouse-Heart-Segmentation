@@ -33,7 +33,7 @@ DS4002-CS3-Mouse-Heart-Segmentation/
 └── SUPPLEMENTAL_MATERIALS/
     ├── README.md                   The two readings to print, with links
     ├── primer.md                   Plain-language background for the case study
-    ├── example_output.png          What a finished model's tracing looks like
+    └── example_output.png          What a finished model's tracing looks like
 ```
 
 ## The data
