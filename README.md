@@ -68,4 +68,4 @@ The first two readings below are the ones to print for the hard copy (see [SUPPL
 
 ## Acknowledgements
 
-This case study is based on Project 3 of DS 4002 (Team Dataverse: Haero Lee, Andrew Nguyen and Hershi Aytoda). Thanks to Shah et al. for openly sharing their data and code, and to Prof. Loreto Alonzi and the DS 4002 teaching team. The rubric format follows the DS 4002 rubrics, adapted from Streifer & Palmer (2020).
+This case study is based on Project 3 of DS 4002 (Team Dataverse: Haero Lee, Andrew Nguyen and Hershi Aytoda). Thanks to Shah et al. for openly sharing their data and code, and to Prof. Loreto Alonzi and Naman. The rubric format follows the DS 4002 rubrics.
