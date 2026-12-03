@@ -34,7 +34,6 @@ DS4002-CS3-Mouse-Heart-Segmentation/
     ├── README.md                   The two readings to print, with links
     ├── primer.md                   Plain-language background for the case study
     ├── example_output.png          What a finished model's tracing looks like
-    └── document_sources/           Editable HTML sources for the Hook and Rubric
 ```
 
 ## The data
