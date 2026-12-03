@@ -26,7 +26,6 @@ File: `Fernandez-Llaneza_2022_SciRep.pdf` (open access, CC BY 4.0)
 |---|---|
 | `primer.md` | Plain-language background: the heart, MRI, U-Nets, Dice, and splitting by mouse |
 | `example_output.png` | A finished model's tracing on one test mouse, for reference |
-| `document_sources/` | Editable HTML sources for `Hook.pdf` and `Rubric.pdf` (open in a browser and print to PDF) |
 
 ## The dataset paper
 
