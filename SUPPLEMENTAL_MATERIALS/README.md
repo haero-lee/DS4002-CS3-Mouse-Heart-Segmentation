@@ -11,7 +11,6 @@ https://www.analyticsvidhya.com/blog/2023/08/unet-architecture-mastering-image-s
 
 **Why read it:** it explains image segmentation and the U-Net (encoder, decoder, skip connections, Dice loss) from the ground up, with TensorFlow/Keras code in the same style as our starter notebook. Read the concept sections closely and skim the code.
 
-*This post is copyrighted by its publisher, so it is linked rather than stored here. To print it, open the link and use your browser's Print → Save as PDF.*
 
 ### 2. Technical article: going deeper
 
