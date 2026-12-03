@@ -1,9 +1,5 @@
 # Supplemental materials
 
-## Readings for the hard copy
-
-Print these two and attach them to the right side of the folder.
-
 ### 1. Blog explainer: start here
 
 Premanand S, "A comprehensive guide to UNET architecture," *Analytics Vidhya*, Aug. 1, 2023.
