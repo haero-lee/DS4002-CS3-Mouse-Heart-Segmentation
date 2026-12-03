@@ -1,6 +1,6 @@
 # Heart of the Matter: Tracing a Mouse Heart with Deep Learning
 
-*A DS 4002 case study for second-year students · University of Virginia*
+*A DS 4002 case study · University of Virginia*
 
 [![Open the starter notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/haero-lee/DS4002-CS3-Mouse-Heart-Segmentation/blob/main/SCRIPTS/heart_seg_starter.ipynb)
 
